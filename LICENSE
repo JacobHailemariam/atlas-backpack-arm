@@ -2,7 +2,7 @@ MIT License
 
 Copyright (c) 2026 Jacob Hailemariam and contributors
 
-james_gestures/handpose.py and james_gestures/motion.py are vendored from the JAMES project:
+atlas/handpose.py and the synth() test helper in tests/hands.py are adapted from the JAMES project:
 Copyright (c) 2026 Chintha Victor Isaac, under the same MIT license.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
